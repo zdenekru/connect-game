@@ -1,0 +1,5 @@
+.history/
+connect-game-backups/
+*.exe
+*.bin
+*.hex
